@@ -1,0 +1,1 @@
+- Did a thorough data analysis of hdb resale prices ranging from 2014 - present. Analysed the trends and insights. Used numpy, matplotlib, seaborn, python
